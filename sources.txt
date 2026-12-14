@@ -1,0 +1,34 @@
+# name                      github repo                          path in repo
+# repo "-" = no upstream, skills/<name>/ is edited here by hand.
+ponytail                    DietrichGebert/ponytail              .
+unslop                      heydamir/unslop                      .
+humanizer                   blader/humanizer                     .
+impeccable                  pbakaus/impeccable                   plugin
+apple-design                dickwu/apple-design-skill            .
+ui-ux-pro-max               nextlevelbuilder/ui-ux-pro-max-skill .claude/skills/ui-ux-pro-max
+security-audit              cloudflare/security-audit-skill      skills/security-audit
+cognitive-design            lyndonkl/claude                      skills/cognitive-design
+cognitive-fallacies-guard   lyndonkl/claude                      skills/cognitive-fallacies-guard
+design-evaluation-audit     lyndonkl/claude                      skills/design-evaluation-audit
+visual-storytelling-design  lyndonkl/claude                      skills/visual-storytelling-design
+information-architecture    lyndonkl/claude                      skills/information-architecture
+d3-visualization            lyndonkl/claude                      skills/d3-visualization
+anomaly-fraud-scanner       lyndonkl/claude                      skills/anomaly-fraud-scanner
+focus                       stephenturner/skill-focus           .
+find-skills                 vercel-labs/skills                   skills/find-skills
+golang-concurrency          samber/cc-skills-golang              skills/golang-concurrency
+golang-error-handling       samber/cc-skills-golang              skills/golang-error-handling
+golang-security             samber/cc-skills-golang              skills/golang-security
+golang-testing              samber/cc-skills-golang              skills/golang-testing
+golang-database             samber/cc-skills-golang              skills/golang-database
+rust-best-practices         apollographql/skills                 skills/rust-best-practices
+rust-async-patterns         wshobson/agents                      plugins/systems-programming/skills/rust-async-patterns
+svelte-code-writer          sveltejs/ai-tools                    tools/skills/svelte-code-writer
+svelte-core-bestpractices   sveltejs/ai-tools                    tools/skills/svelte-core-bestpractices
+react-best-practices        vercel-labs/agent-skills             skills/react-best-practices
+flutter-apply-architecture-best-practices flutter/agent-plugins                skills/flutter-apply-architecture-best-practices
+flutter-fix-layout-issues   flutter/agent-plugins                skills/flutter-fix-layout-issues
+differential-review         trailofbits/skills                   plugins/differential-review
+supply-chain-risk-auditor   trailofbits/skills                   plugins/supply-chain-risk-auditor
+deslop                      davila7/claude-code-templates        cli-tool/components/skills/sentry/deslop
+ste80-humanizer             Dodaios/ste80-humanizer              .
